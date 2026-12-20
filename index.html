@@ -1,163 +1,178 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="robots" content="noindex"> <!-- recordar borrar esta etiqueta antes de subir a producción  -->
-    <meta name="description" content="Aun así... Te serviré - Edith Winter">
-    <title>Aun así... Te serviré</title> 
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&display=swap">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
-
-<!-- fuentes titulos -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex"> <!-- recordar borrar esta etiqueta antes de subir a producción  -->
+<meta name="description" content="Aun así... Te serviré - Edith Winter">
+<meta name="theme-color" content="#9560d2">
+<title>Aun así... Te serviré</title>
+<script>(function(){var r=document.documentElement;r.classList.add('js','is-loading');setTimeout(function(){if(!window.__ok){r.classList.remove('is-loading');r.classList.add('ready','fallback')}},8000)})();</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playball&display=swap" rel="stylesheet">
-<!-- fuentes texto -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playball&family=Vollkorn:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Playball&family=Vollkorn:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+<!-- Bootstrap va antes que style.css para que tus estilos lo puedan sobrescribir -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<!-- Pantalla de carga con imagen animada -->
-<div id="loader-wrapper"> 
+<div id="progress"></div>
+
+<!-- Pantalla de carga -->
+<div id="loader-wrapper">
+  <div class="book"><i></i><i></i><i></i></div>
   <p class="loading-text">Cargando...</p>
 </div>
 
-
-
-    <!-- Encabezado con imagen y frase -->
-    <header class="hero">
-        <div class="overlay">
-            <h1>Aun así...Te serviré</h1>
-            <p>Edith Winter, Una historia de fe que inspira</p>
-        </div>
-    </header>
-
-    <!-- fotos -->
-    <div id="multiImageCarousel" class="carousel slide mb-5" data-bs-ride="carousel">
-      <div class="carousel-inner">
-
-    <!-- Slide 1 -->
-    <div class="carousel-item active">
-      <div class="d-flex justify-content-center">
-        <img src="fotos-dibujo/Cap-1.png" class="img-fluid mx-2" style="max-width: 18%;" alt="" loading="lazy">
-        <img src="fotos-dibujo/Cap-2a.png" class="img-fluid mx-2" style="max-width: 18%;" alt="" loading="lazy">
-        <img src="fotos-dibujo/Cap-2b.png" class="img-fluid mx-2" style="max-width: 18%;" alt="" loading="lazy">
-        <img src="fotos-dibujo/Cap-3.png" class="img-fluid mx-2" style="max-width: 18%;" alt="" loading="lazy">
-      </div>
-    </div>
-
-    <!-- Slide 2 -->
-    <div class="carousel-item">
-      <div class="d-flex justify-content-center">
-        <img src="fotos-dibujo/Cap-4.png" class="img-fluid mx-2" style="max-width: 18%;" alt="" loading="lazy">
-        <img src="fotos-dibujo/Cap-5.png" class="img-fluid mx-2" style="max-width: 18%;" alt="" loading="lazy">
-        <img src="fotos-dibujo/Cap-6.png" class="img-fluid mx-2" style="max-width: 18%;" alt="" loading="lazy">
-        <img src="fotos-dibujo/Cap-7.png" class="img-fluid mx-2" style="max-width: 18%;" alt="" loading="lazy">
-      </div>
-    </div>
-
-<!-- Slide 3 -->
-    <div class="carousel-item">
-      <div class="d-flex justify-content-center">
-        <img src="fotos-dibujo/Cap-8.png" class="img-fluid mx-2" style="max-width: 18%;" alt="" loading="lazy">
-        <img src="fotos-dibujo/Cap-9.png" class="img-fluid mx-2" style="max-width: 18%;" alt="" loading="lazy">
-        <img src="fotos-dibujo/Cap-10.jpeg" class="img-fluid mx-2" style="max-width: 18%;" alt="" loading="lazy">
-        <img src="fotos-dibujo/Cap-11.png" class="img-fluid mx-2" style="max-width: 18%;" alt="" loading="lazy">
-      </div>
-    </div>
-<!-- Slide 4 -->
-    <div class="carousel-item">
-      <div class="d-flex justify-content-center">
-        <img src="fotos-dibujo/Cap-12.png" class="img-fluid mx-2" style="max-width: 18%;" alt="" loading="lazy">
-        <img src="fotos-dibujo/Cap-13.png" class="img-fluid mx-2" style="max-width: 18%;" alt="" loading="lazy">
-        <img src="fotos-dibujo/Cap-14.png" class="img-fluid mx-2" style="max-width: 18%;" alt="" loading="lazy">
-        <img src="fotos-dibujo/Cap-16.jpeg" class="img-fluid mx-2" style="max-width: 18%;" alt="" loading="lazy">
-      </div>
-    </div>
-
-
+<!-- Encabezado -->
+<header class="hero">
+  <div class="rays"></div>
+  <div class="orb o1"></div><div class="orb o2"></div>
+  <div class="hero-sparks"></div>
+  <div class="overlay">
+    <div class="orn"><i></i><svg viewBox="0 0 24 24"><path fill="#fff" d="M12 0c.8 7.2 4.8 11.2 12 12-7.2.8-11.2 4.8-12 12-.8-7.2-4.8-11.2-12-12C7.2 11.2 11.2 7.2 12 0z"/></svg><i></i></div>
+    <h1>Aun así... Te serviré</h1>
+    <p class="hero-sub"><b>Edith Winter</b>, Una historia de fe que inspira</p>
   </div>
-  <button onclick="location.href='pagina2_fotos/galeria.html'" class="boton">Ver fotos</button>
-</div>
+  <a class="cue" href="#historia" aria-label="Seguir bajando"><span>Desliza</span><i></i></a>
+  <div class="waves"><div class="wave w1"></div><div class="wave w2"></div></div>
+</header>
 
+<!-- Fotos -->
+<section class="seccion-historia" id="historia">
+  <div class="section-head reveal">
+    <h2 class="script">Un vistazo a la historia</h2>
+    <span class="ornamento"></span>
+  </div>
+
+  <div id="multiImageCarousel" class="carousel slide reveal" style="--d:.15s">
+    <div class="carousel-inner">
+
+      <!-- Slide 1 -->
+      <div class="carousel-item active"><div class="slide-row">
+        <figure class="foto"><img src="fotos-dibujo/Cap-1.png" alt="Capítulo 1" loading="lazy"></figure>
+        <figure class="foto"><img src="fotos-dibujo/Cap-2a.png" alt="Capítulo 2" loading="lazy"></figure>
+        <figure class="foto"><img src="fotos-dibujo/Cap-2b.png" alt="Capítulo 2" loading="lazy"></figure>
+        <figure class="foto"><img src="fotos-dibujo/Cap-3.png" alt="Capítulo 3" loading="lazy"></figure>
+      </div></div>
+
+      <!-- Slide 2 -->
+      <div class="carousel-item"><div class="slide-row">
+        <figure class="foto"><img src="fotos-dibujo/Cap-4.png" alt="Capítulo 4" loading="lazy"></figure>
+        <figure class="foto"><img src="fotos-dibujo/Cap-5.png" alt="Capítulo 5" loading="lazy"></figure>
+        <figure class="foto"><img src="fotos-dibujo/Cap-6.png" alt="Capítulo 6" loading="lazy"></figure>
+        <figure class="foto"><img src="fotos-dibujo/Cap-7.png" alt="Capítulo 7" loading="lazy"></figure>
+      </div></div>
+
+      <!-- Slide 3 -->
+      <div class="carousel-item"><div class="slide-row">
+        <figure class="foto"><img src="fotos-dibujo/Cap-8.png" alt="Capítulo 8" loading="lazy"></figure>
+        <figure class="foto"><img src="fotos-dibujo/Cap-9.png" alt="Capítulo 9" loading="lazy"></figure>
+        <figure class="foto"><img src="fotos-dibujo/Cap-10.jpeg" alt="Capítulo 10" loading="lazy"></figure>
+        <figure class="foto"><img src="fotos-dibujo/Cap-11.png" alt="Capítulo 11" loading="lazy"></figure>
+      </div></div>
+
+      <!-- Slide 4 -->
+      <div class="carousel-item"><div class="slide-row">
+        <figure class="foto"><img src="fotos-dibujo/Cap-12.png" alt="Capítulo 12" loading="lazy"></figure>
+        <figure class="foto"><img src="fotos-dibujo/Cap-13.png" alt="Capítulo 13" loading="lazy"></figure>
+        <figure class="foto"><img src="fotos-dibujo/Cap-14.png" alt="Capítulo 14" loading="lazy"></figure>
+        <figure class="foto"><img src="fotos-dibujo/Cap-16.jpeg" alt="Capítulo 16" loading="lazy"></figure>
+      </div></div>
+
+    </div>
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#multiImageCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Fotos 1"></button>
+      <button type="button" data-bs-target="#multiImageCarousel" data-bs-slide-to="1" aria-label="Fotos 2"></button>
+      <button type="button" data-bs-target="#multiImageCarousel" data-bs-slide-to="2" aria-label="Fotos 3"></button>
+      <button type="button" data-bs-target="#multiImageCarousel" data-bs-slide-to="3" aria-label="Fotos 4"></button>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#multiImageCarousel" data-bs-slide="prev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg><span class="visually-hidden">Anterior</span></button>
+    <button class="carousel-control-next" type="button" data-bs-target="#multiImageCarousel" data-bs-slide="next"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg><span class="visually-hidden">Siguiente</span></button>
+  </div>
+
+  <a href="pagina2_fotos/galeria.html" class="boton reveal z">Ver fotos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+</section>
 
 <!-- Amazon -->
-<div class="container-amazon ">
+<section class="container-amazon card-s reveal">
+  <span class="deco d1" data-p=".12"></span><span class="deco d2" data-p="-.08"></span>
+  <div class="sparkles" data-sparkles="8"></div>
   <div class="amazon-container">
-    <div class="amazon-texto">
-      <h2>Consíguelo aquí</h2>
+    <div class="amazon-texto reveal l" style="--d:.1s">
+      <h2 class="script">Consíguelo aquí</h2>
       <p>Descubre "Aun así... Te serviré", la novela que te atrapará desde la primera página y te dejará reflexionando mucho después de terminarla</p>
-      <a href="https://a.co/d/6WfcMKt" target="_blank" class="btn btn-primary botonAmazon">Ir a Amazon</a>
+      <a href="https://a.co/d/6WfcMKt" target="_blank" rel="noopener" class="botonAmazon">Ir a Amazon <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       <p class="advertencia">(solo disponible para el exterior)</p>
     </div>
-    <img src="fotos-libro/portada.jpg" alt="Libro">
+    <div class="book-3d tilt-zone reveal book3" style="--d:.25s">
+      <div class="tilt"><div class="book-float"><img src="fotos-libro/portada.jpg" alt="Portada del libro Aun así... Te serviré"></div></div>
+    </div>
   </div>
-</div>
+</section>
 
-
-
-<!-- Escuela-->
-<div class="container-escuela">
+<!-- Escuela -->
+<section class="container-escuela card-s reveal z">
+  <span class="deco d1" data-p=".1"></span><span class="deco d2" data-p="-.1"></span>
+  <div class="sparkles" data-sparkles="6"></div>
   <div class="escuela-container">
-      <iframe width="560" height="315" src="https://www.youtube.com/embed/oqxbwDAtNCE?si=zYp3j9kij-hG7nch" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-    <div class="escuela-texto">
+    <div class="video-frame reveal l" style="--d:.1s">
+      <iframe width="560" height="315" src="https://www.youtube.com/embed/oqxbwDAtNCE?si=zYp3j9kij-hG7nch" title="YouTube video player" frameborder="0" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    </div>
+    <div class="escuela-texto reveal r" style="--d:.25s">
       <h2>ESCUELA NUEVA ARGENTINA</h2>
       <p>Una escuela nacida del amor, rendidos a Dios en la tarea de pastorear vidas y trasformar mentes corazones y familias para su gloria.</p>
-      <a href="https://youtube.com/playlist?list=PLIgRC2yzwlezj9BwCFBHv0cxFuFP64N8m&si=b-5v5IGEqS4Xiq5L" target="_blank" class="btn btn-primary">Ver Mas Videos</a>
-
-      <a href="https://www.facebook.com/share/16wzffWATM/" target="_blank" class="btn btn-primary">Ver  Facebook</a>
-
-      <a href="https://maps.app.goo.gl/da1msgnsh6mAJXbHA" target="_blank" class="btn btn-primary">Ver en el mapa</a>
+      <div class="escuela-links">
+        <a href="https://youtube.com/playlist?list=PLIgRC2yzwlezj9BwCFBHv0cxFuFP64N8m&si=b-5v5IGEqS4Xiq5L" target="_blank" rel="noopener" class="btn-soft"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>Ver Más Videos</a>
+        <a href="https://www.facebook.com/share/16wzffWATM/" target="_blank" rel="noopener" class="btn-soft"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v6h4v-6h3l1-4h-4V8z"/></svg>Ver Facebook</a>
+        <a href="https://maps.app.goo.gl/da1msgnsh6mAJXbHA" target="_blank" rel="noopener" class="btn-soft"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Ver en el mapa</a>
+      </div>
     </div>
   </div>
-</div>
-
+</section>
 
 <!-- Donaciones -->
-<div class="container-donaciones">
+<section class="container-donaciones card-s reveal f">
+  <span class="deco d1" data-p=".1"></span><span class="deco d2" data-p="-.1"></span>
+  <div class="sparkles" data-sparkles="8"></div>
   <div class="donaciones-container">
     <div class="donaciones-texto">
-      <h2>DONACIONES</h2>
-      <p>
-        Si Dios pone en tu corazón donar para la obra que se lleva a cabo en la Escuela Nueva Argentina, puedes enviarla a la siguiente cuenta:
-      </p>
+      <h2><svg class="heart" viewBox="0 0 24 24"><path fill="currentColor" d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>DONACIONES</h2>
+      <p>Si Dios pone en tu corazón donar para la obra que se lleva a cabo en la Escuela Nueva Argentina, puedes enviarla a la siguiente cuenta:</p>
     </div>
-    <div class="donaciones-info">
-      <p id="info-donacion">
-        CVU: 0000003100091360860162<br>
-        Alias: teservire<br>
-        CUIT/CUIL: 27059960569<br>
-        Mercado Pago
-      </p>
-      <button class="btn btn-primary" onclick="copiarTexto()">COPIAR</button>
+    <div class="donaciones-info tilt-zone">
+      <div class="tarjeta tilt">
+        <div class="mp-head">
+          <svg class="chip" viewBox="0 0 40 30"><rect width="40" height="30" rx="6" fill="#f3d98b"/><path d="M0 10h40M0 20h40M14 0v30M26 0v30" stroke="#b98f2c" stroke-width="1.5" fill="none"/></svg>
+          <span class="mp">Mercado Pago</span>
+        </div>
+        <dl id="info-donacion">
+          <div class="dato"><div><dt>CVU</dt><dd>0000003100091360860162</dd></div><button type="button" class="copy-mini" aria-label="Copiar CVU"><svg class="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></svg><svg class="i-ok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></button></div>
+          <div class="dato"><div><dt>Alias</dt><dd>teservire</dd></div><button type="button" class="copy-mini" aria-label="Copiar alias"><svg class="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></svg><svg class="i-ok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></button></div>
+          <div class="dato"><div><dt>CUIT/CUIL</dt><dd>27059960569</dd></div><button type="button" class="copy-mini" aria-label="Copiar CUIT/CUIL"><svg class="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h8"/></svg><svg class="i-ok" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></button></div>
+        </dl>
+        <button type="button" class="btn-copiar"><span class="lbl">COPIAR</span><span class="okl">¡COPIADO!</span></button>
+      </div>
     </div>
   </div>
-</div>
+</section>
 
+<!-- Footer -->
+<footer id="Contacto">
+  <div class="waves fw"><div class="wave w3"></div></div>
+  <div class="sparkles" data-sparkles="10"></div>
+  <div class="container footer-container">
+    <div class="footer-info reveal">
+      <p class="verso">“Así que no nos cansemos de hacer el bien. A su debido tiempo, cosecharemos numerosas bendiciones si no nos damos por vencidos.”</p>
+      <p class="cita">Gálatas 6:9</p>
+    </div>
+  </div>
+</footer>
 
+<div id="toast" role="status" aria-live="polite"></div>
 
-    <!-- Footer -->
-    <footer id="Contacto">
-        <div class="container footer-container">
-            <div class="footer-info">
-                <p>
-                    "Así que no nos cansemos de hacer el bien. A su debido tiempo, cosecharemos numerosas bendiciones si no nos damos por vencidos."
-                </p>
-                <P>Gálatas 6:9</P>
-            </div>
-    </footer>
-
-
-
-
-
-
-    <!-- Scripts -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="script.js"></script>
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
-
